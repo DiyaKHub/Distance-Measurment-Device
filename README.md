@@ -91,4 +91,4 @@ An additional 0.2 cm margin is applied to the calculated distance.
 
 ## Project Images
 
-![Arduino Fan Circuit](distance%20device.png)
+![Arduino Distance Measuring Device](distance%20device.png)
