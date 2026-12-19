@@ -91,4 +91,4 @@ An additional 0.2 cm margin is applied to the calculated distance.
 
 ## Project Images
 
-![Product Image](Distance Device.png)
+![Arduino Fan Circuit](images/DC%20FAN.png)
