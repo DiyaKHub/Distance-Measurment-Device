@@ -22,7 +22,7 @@ void setup() {
 void loop() {
 
   digitalWrite (Trig_PIN, LOW);               // Starts off - prevents floating
-  delayMicroseconds(2);                       // Waits for 2 seconds
+  delayMicroseconds(2);                       // Waits for 2 microseconds
   digitalWrite (Trig_PIN, HIGH);              // Turns on - sends a pulse in ECHO pin
   delayMicroseconds (10);                     // Gives some time to get a pulse back - ONLY FIRST PULSE, NOT SECOND
   digitalWrite (Trig_PIN, LOW);
