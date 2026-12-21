@@ -89,6 +89,4 @@ The calculation converts the measured echo duration into centimeters.
 
 An additional 0.2 cm margin is applied to the calculated distance.
 
-## Project Images
 
-![Arduino Distance Measuring Device](Distance%20Device.png)
